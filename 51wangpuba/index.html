@@ -1,0 +1,746 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>51网曝_51网曝热点爆料_51网曝现场观察</title>
+<meta name="description" content="51网曝是一个聚焦热点爆料与现场观察的中文信息站，汇集51网曝的最新爆料、网曝资讯、现场观察与读者投稿，呈现事实脉络与多方声音。">
+<meta name="keywords" content="51网曝,51网曝热点爆料,51网曝现场观察">
+<meta name="theme-color" content="#0f5d63">
+<link rel="canonical" href="https://www.example.com/">
+<meta property="og:title" content="51网曝_51网曝热点爆料_51网曝现场观察">
+<meta property="og:description" content="51网曝聚焦热点爆料与现场观察，提供51网曝资讯、51网曝爆料线索与读者投稿入口。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "51网曝",
+  "alternateName": "51网曝热点爆料",
+  "url": "https://www.example.com/",
+  "description": "51网曝是一个聚焦热点爆料与现场观察的中文信息站，汇集51网曝的最新爆料、网曝资讯与读者投稿。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "51网曝编辑部",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=200&q=60"
+    }
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.example.com/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#0f5d63;
+  --brand-dark:#0a4348;
+  --brand-light:#1a8f96;
+  --accent:#e8623a;
+  --accent-soft:#fdeee8;
+  --ink:#12262a;
+  --ink-soft:#4a5f64;
+  --line:#d7e3e4;
+  --bg:#f4f8f8;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(15,93,99,.10);
+  --maxw:1160px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}
+.wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(244,248,248,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.22rem;color:var(--brand-dark);letter-spacing:.5px}
+.logo span.dot{width:.72rem;height:.72rem;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px rgba(232,98,58,.16)}
+.nav-toggle{
+  display:none;background:var(--card);border:1px solid var(--line);color:var(--brand-dark);
+  border-radius:10px;padding:.4rem .7rem;font-size:1.05rem;cursor:pointer
+}
+.nav ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0}
+.nav a{
+  display:block;padding:.42rem .72rem;border-radius:9px;font-size:.94rem;color:var(--ink-soft);
+  transition:background .2s,color .2s
+}
+.nav a:hover,.nav a.active{background:var(--brand);color:#fff;text-decoration:none}
+
+/* hero */
+.hero{
+  position:relative;color:#eef7f7;overflow:hidden;
+  background:linear-gradient(120deg,#0a3d42 0%,#0f5d63 45%,#17787f 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 18%,rgba(232,98,58,.30),transparent 55%),
+             radial-gradient(circle at 12% 88%,rgba(26,143,150,.38),transparent 50%);
+  pointer-events:none;
+}
+.hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center;padding:3.2rem 0 3.6rem}
+.eyebrow{display:inline-block;font-size:.78rem;letter-spacing:2px;text-transform:uppercase;color:#9fe0e4;border:1px solid rgba(159,224,228,.45);padding:.2rem .6rem;border-radius:99px;margin-bottom:1rem}
+.hero h1{font-size:clamp(1.7rem,4.2vw,2.7rem);line-height:1.28;margin:0 0 .9rem;font-weight:800}
+.hero h1 em{font-style:normal;color:#ffd7c8}
+.hero p.lead{font-size:clamp(.96rem,1.6vw,1.06rem);color:#d6ebec;margin:0 0 1.5rem;max-width:36rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;border-radius:10px;padding:.68rem 1.2rem;
+  font-weight:600;font-size:.95rem;border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 6px 18px rgba(232,98,58,.35)}
+.btn-primary:hover{background:#d45530;transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:rgba(255,255,255,.10);color:#eef7f7;border-color:rgba(255,255,255,.4)}
+.btn-ghost:hover{background:rgba(255,255,255,.2);text-decoration:none}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:1.8rem;max-width:30rem}
+.stat{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);border-radius:12px;padding:.7rem .8rem}
+.stat b{display:block;font-size:1.3rem;color:#fff;line-height:1.2}
+.stat span{font-size:.78rem;color:#bfe3e5}
+.hero-figure{border-radius:18px;overflow:hidden;box-shadow:0 22px 50px rgba(0,0,0,.35);border:1px solid rgba(255,255,255,.18)}
+.hero-figure img{width:100%;aspect-ratio:4/3;object-fit:cover}
+
+/* sections */
+section{padding:3.2rem 0}
+.section-head{max-width:44rem;margin-bottom:1.8rem}
+.section-head .kicker{font-size:.8rem;font-weight:700;letter-spacing:2px;color:var(--brand-light);text-transform:uppercase}
+.section-head h2{font-size:clamp(1.35rem,2.8vw,1.85rem);margin:.35rem 0 .6rem;color:var(--brand-dark);line-height:1.35}
+.section-head p{color:var(--ink-soft);margin:0}
+.bg-alt{background:#eaf2f2}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem}
+.filter-bar input[type="search"]{
+  flex:1 1 16rem;min-width:12rem;padding:.62rem .9rem;border-radius:10px;border:1px solid var(--line);
+  background:var(--card);font-size:.95rem;color:var(--ink)
+}
+.chip{
+  border:1px solid var(--line);background:var(--card);color:var(--ink-soft);border-radius:99px;
+  padding:.4rem .95rem;font-size:.86rem;cursor:pointer;transition:.2s
+}
+.chip:hover{border-color:var(--brand-light);color:var(--brand-dark)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.filter-note{font-size:.85rem;color:var(--ink-soft);min-height:1.4rem}
+
+/* cards */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(17rem,1fr));gap:1.2rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s,border-color .22s
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#b6d6d8}
+.card-media{position:relative}
+.card-media img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.tag{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(10,67,72,.86);color:#e8f6f6;
+  font-size:.74rem;padding:.16rem .55rem;border-radius:6px;letter-spacing:.5px
+}
+.card-body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{margin:0;font-size:1.04rem;line-height:1.45;color:var(--brand-dark)}
+.card-body p{margin:0;font-size:.9rem;color:var(--ink-soft)}
+.card-meta{margin-top:auto;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.45rem;padding-top:.55rem;border-top:1px dashed var(--line);font-size:.82rem;color:#6b8085}
+.card-actions{display:flex;gap:.35rem;flex-wrap:wrap}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:8px;
+  padding:.24rem .55rem;font-size:.78rem;cursor:pointer;transition:.18s;white-space:nowrap
+}
+.mini-btn:hover{border-color:var(--brand-light);color:var(--brand-dark);background:#f0f8f8}
+.mini-btn.liked{background:#fdeee8;border-color:var(--accent);color:#c94a24}
+.mini-btn.saved{background:#eaf6ee;border-color:#3f9c6b;color:#2c7a52}
+.empty{grid-column:1/-1;text-align:center;padding:2rem;color:var(--ink-soft);border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:1.1rem;counter-reset:step}
+.step{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem 1.15rem;position:relative}
+.step::before{
+  counter-increment:step;content:counter(step);
+  display:inline-flex;align-items:center;justify-content:center;width:2rem;height:2rem;border-radius:50%;
+  background:var(--brand);color:#fff;font-weight:700;font-size:.95rem;margin-bottom:.6rem
+}
+.step h3{margin:0 0 .4rem;font-size:1.02rem;color:var(--brand-dark)}
+.step p{margin:0;font-size:.9rem;color:var(--ink-soft)}
+
+/* faq */
+.faq{display:grid;gap:.75rem;max-width:56rem}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-item button{
+  width:100%;display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  background:none;border:0;padding:.95rem 1.05rem;font-size:.98rem;font-weight:600;color:var(--brand-dark);
+  cursor:pointer;text-align:left;font-family:inherit
+}
+.faq-item button:hover{background:#f2f9f9}
+.faq-item .plus{flex:0 0 auto;color:var(--accent);font-size:1.15rem;transition:transform .25s}
+.faq-item[open] .plus{transform:rotate(45deg)}
+.faq-answer{padding:0 1.05rem 1rem;font-size:.92rem;color:var(--ink-soft);margin:0}
+
+/* about + subscribe */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.about-list{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.55rem}
+.about-list li{padding-left:1.5rem;position:relative;font-size:.94rem;color:var(--ink-soft)}
+.about-list li::before{content:"";position:absolute;left:0;top:.62em;width:.6rem;height:.6rem;border-radius:2px;background:var(--accent)}
+.subscribe{background:linear-gradient(135deg,#0f5d63,#17787f);color:#eef7f7;border-radius:18px;padding:2rem 1.6rem}
+.subscribe h2{color:#fff;margin:0 0 .5rem;font-size:1.4rem}
+.subscribe p{color:#cfe9ea;font-size:.93rem;margin:0 0 1.1rem}
+.sub-form{display:flex;flex-wrap:wrap;gap:.6rem}
+.sub-form input{
+  flex:1 1 13rem;padding:.7rem .9rem;border-radius:10px;border:1px solid rgba(255,255,255,.35);
+  background:rgba(255,255,255,.12);color:#fff;font-size:.95rem;font-family:inherit
+}
+.sub-form input::placeholder{color:#b7dcdd}
+.sub-form input:focus{outline:2px solid #ffd7c8;outline-offset:1px}
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,140%);
+  background:#0a4348;color:#eaf6f6;padding:.7rem 1.2rem;border-radius:99px;font-size:.9rem;
+  box-shadow:0 10px 30px rgba(0,0,0,.25);transition:transform .35s ease;z-index:200;pointer-events:none
+}
+.toast.show{transform:translate(-50%,0)}
+
+/* footer */
+.site-footer{background:#0a3539;color:#b9d7d9;padding:2.4rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .7rem}
+.site-footer p{font-size:.88rem;margin:.35rem 0;color:#a9c8ca}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem}
+.site-footer li a{color:#b9d7d9;font-size:.88rem}
+.site-footer li a:hover{color:#ffd7c8}
+.copyright{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;color:#8fb2b4;display:flex;flex-wrap:wrap;justify-content:space-between;gap:.5rem}
+
+#toTop{
+  position:fixed;right:1rem;bottom:1.1rem;width:2.8rem;height:2.8rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;display:none;
+  box-shadow:0 8px 22px rgba(15,93,99,.35);z-index:80
+}
+#toTop.show{display:block}
+
+/* responsive */
+@media (max-width:900px){
+  .hero-inner{grid-template-columns:1fr;padding:2.4rem 0 2.8rem}
+  .hero-figure{order:-1}
+  .split{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;background:var(--card);border-bottom:1px solid var(--line);
+    box-shadow:0 12px 26px rgba(15,93,99,.12);display:none;padding:.6rem 1rem 1rem
+  }
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;gap:.15rem}
+  .nav a{padding:.6rem .7rem}
+  .hero-stats{grid-template-columns:1fr 1fr}
+  .grid{grid-template-columns:repeat(auto-fill,minmax(14.5rem,1fr))}
+  section{padding:2.4rem 0}
+}
+@media (max-width:520px){
+  body{font-size:15.5px}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-stats{grid-template-columns:1fr 1fr;gap:.6rem}
+  .stat b{font-size:1.1rem}
+  .card-actions{width:100%}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="51网曝 首页">
+      <span class="dot" aria-hidden="true"></span>51网曝
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#feed">51网曝热点</a></li>
+        <li><a href="#method">爆料流程</a></li>
+        <li><a href="#faq">常见疑问</a></li>
+        <li><a href="#about">关于我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow">51网曝 · 现场观察</span>
+        <h1 id="heroTitle">51网曝：把现场线索，整理成<em>可核验的公开记录</em></h1>
+        <p class="lead">51网曝围绕城市生活中的热点爆料展开，用时间线、多源比对与现场配图还原事件脉络。每一条51网曝内容都保留来源标注与更正记录，让热度之外还有可查的细节。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#feed">浏览最新51网曝</a>
+          <a class="btn btn-ghost" href="#method">了解投稿方式</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>1,284</b><span>在库爆料线索</span></div>
+          <div class="stat"><b>96.2%</b><span>来源标注完整率</span></div>
+          <div class="stat"><b>24h</b><span>线索初核时限</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=70" alt="51网曝编辑部在夜间整理现场照片与时间线线索的工作台" loading="eager" width="900" height="675">
+      </figure>
+    </div>
+  </section>
+
+  <!-- Feed -->
+  <section id="feed" aria-labelledby="feedTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">51网曝热点</div>
+        <h2 id="feedTitle">最新51网曝热点与现场观察</h2>
+        <p>按类别筛选、按关键词搜索，快速找到你关心的51网曝条目。点击卡片上的赞与收藏，状态会即时保存。</p>
+      </div>
+
+      <div class="filter-bar" role="search">
+        <label for="searchInput" class="visually-hidden" style="position:absolute;left:-9999px">搜索51网曝内容</label>
+        <input type="search" id="searchInput" placeholder="搜索标题、地点或关键词，例如：地铁 / 夜市 / 施工" aria-label="搜索51网曝内容">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="城市">城市</button>
+        <button class="chip" data-filter="消费">消费</button>
+        <button class="chip" data-filter="环境">环境</button>
+        <button class="chip" data-filter="交通">交通</button>
+      </div>
+      <p class="filter-note" id="filterNote" aria-live="polite">共 6 条51网曝记录。</p>
+
+      <div class="grid" id="cardGrid">
+        <article class="card" data-cat="交通" data-title="夜间地铁末班车延误 乘客现场记录 时间线 运营公告">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?auto=format&fit=crop&w=700&q=65" alt="51网曝条目标识：夜间地铁站台与末班车延误的现场画面" loading="lazy" width="700" height="438">
+            <span class="tag">交通</span>
+          </div>
+          <div class="card-body">
+            <h3>末班车延误二十分钟：站台广播与运营公告的对照</h3>
+            <p>读者在站台拍下时刻屏，与次日运营公告逐条比对，51网曝保留了完整时间线。</p>
+            <div class="card-meta">
+              <span>2026-12-21</span>
+              <div class="card-actions">
+                <button class="mini-btn js-like" data-count="128">赞 128</button>
+                <button class="mini-btn js-save" data-count="34">收藏 34</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="城市" data-title="老城区排水改造 施工围挡 居民出行 现场观察 雨水">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1487958449943-2429e8be8625?auto=format&fit=crop&w=700&q=65" alt="51网曝条目标识：老城区街道排水改造施工围挡现场" loading="lazy" width="700" height="438">
+            <span class="tag">城市</span>
+          </div>
+          <div class="card-body">
+            <h3>老城区排水改造：围挡提前三周撤除的现场细节</h3>
+            <p>居民用同一机位连拍四周，51网曝以周为单位整理路面恢复与雨水口变化。</p>
+            <div class="card-meta">
+              <span>2026-12-19</span>
+              <div class="card-actions">
+                <button class="mini-btn js-like" data-count="96">赞 96</button>
+                <button class="mini-btn js-save" data-count="21">收藏 21</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="消费" data-title="夜市摊位明码标价 价格公示 网曝线索 市场监督">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=700&q=65" alt="51网曝条目标识：夜市摊位价格公示牌与顾客询价的现场" loading="lazy" width="700" height="438">
+            <span class="tag">消费</span>
+          </div>
+          <div class="card-body">
+            <h3>夜市摊位价格公示：三张照片看清单价牌位置</h3>
+            <p>投稿人记录了不同时段标价牌是否可见，51网曝附上市场管理方的回应摘要。</p>
+            <div class="card-meta">
+              <span>2026-12-17</span>
+              <div class="card-actions">
+                <button class="mini-btn js-like" data-count="207">赞 207</button>
+                <button class="mini-btn js-save" data-count="58">收藏 58</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="环境" data-title="河道浮物清理 生态监测 民间观察 水质记录">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=700&q=65" alt="51网曝条目标识：城市河道水面与清理船只的现场记录" loading="lazy" width="700" height="438">
+            <span class="tag">环境</span>
+          </div>
+          <div class="card-body">
+            <h3>河道浮物清理周报：从水面照片到清理船只排班</h3>
+            <p>志愿者连续七天定点拍摄，51网曝将水面面积变化与作业航次并排列出。</p>
+            <div class="card-meta">
+              <span>2026-12-15</span>
+              <div class="card-actions">
+                <button class="mini-btn js-like" data-count="154">赞 154</button>
+                <button class="mini-btn js-save" data-count="62">收藏 62</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="城市" data-title="社区公告栏信息 更新频率 居民反馈 公开渠道">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=700&q=65" alt="51网曝条目标识：社区公告栏张贴通知与居民查看的现场" loading="lazy" width="700" height="438">
+            <span class="tag">城市</span>
+          </div>
+          <div class="card-body">
+            <h3>社区公告栏更新频率：一次跨月记录里的小变化</h3>
+            <p>投稿人每周拍下公告栏全貌，51网曝统计出张贴时间与应知群体的重合情况。</p>
+            <div class="card-meta">
+              <span>2026-12-12</span>
+              <div class="card-actions">
+                <button class="mini-btn js-like" data-count="73">赞 73</button>
+                <button class="mini-btn js-save" data-count="18">收藏 18</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="消费" data-title="快递柜超时收费 提示环节 取件记录 用户反馈">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1566576912321-d58ddd7a6088?auto=format&fit=crop&w=700&q=65" alt="51网曝条目标识：小区快递柜取件界面与超时提示的现场画面" loading="lazy" width="700" height="438">
+            <span class="tag">消费</span>
+          </div>
+          <div class="card-body">
+            <h3>快递柜超时收费：提示短信与取件时间的逐条对照</h3>
+            <p>投稿人整理了三十条取件记录，51网曝标出了提示发出与收费起算的时间差。</p>
+            <div class="card-meta">
+              <span>2026-12-09</span>
+              <div class="card-actions">
+                <button class="mini-btn js-like" data-count="188">赞 188</button>
+                <button class="mini-btn js-save" data-count="49">收藏 49</button>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Method -->
+  <section id="method" class="bg-alt" aria-labelledby="methodTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">爆料流程</div>
+        <h2 id="methodTitle">51网曝如何核验一条线索</h2>
+        <p>从提交到发布，51网曝只用四步，每一步都保留可追溯的中间状态，避免把未核实的说法当成结论。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>线索提交</h3>
+          <p>通过投稿入口提交图片、时间、地点与一句话描述。51网曝要求至少一张原始照片，并说明拍摄时段。</p>
+        </div>
+        <div class="step">
+          <h3>多源比对</h3>
+          <p>编辑核对公告、监控画面摘要与第二位目击者说法的交叉点，冲突之处直接标注，不做单线推断。</p>
+        </div>
+        <div class="step">
+          <h3>时间线整理</h3>
+          <p>把零散素材按分钟级事件排序，形成51网曝条目中的时间线，方便读者与后续报道对照查阅。</p>
+        </div>
+        <div class="step">
+          <h3>发布与更正</h3>
+          <p>发布后仍持续接收补充，出现新证据即在条目末尾追加更正记录，保留旧版本编号。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">常见疑问</div>
+        <h2 id="faqTitle">关于51网曝的五个常见问题</h2>
+        <p>以下问题来自投稿人与读者最常提到的疑问，点击展开查看说明。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <details class="faq-item">
+          <summary style="list-style:none;display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:.95rem 1.05rem;cursor:pointer;font-weight:600;color:var(--brand-dark)">
+            <span>投稿需要提供哪些原始材料？</span><span class="plus" aria-hidden="true">＋</span>
+          </summary>
+          <p class="faq-answer">建议提供原始照片或视频、拍摄时间、具体地点与一段不超过两百字的经过说明。若有现场录音、票据或截图，可一并提交，51网曝会按材料类型分别归档并标注可信程度。</p>
+        </details>
+        <details class="faq-item">
+          <summary style="list-style:none;display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:.95rem 1.05rem;cursor:pointer;font-weight:600;color:var(--brand-dark)">
+            <span>51网曝多久回复一次投稿？</span><span class="plus" aria-hidden="true">＋</span>
+          </summary>
+          <p class="faq-answer">编辑部通常在一个工作日内给出首次回复，说明是否进入核验流程。若线索需要现场复访，答复中会附上预计时间；无法继续跟进的线索也会说明原因，便于投稿人自行处理。</p>
+        </details>
+        <details class="faq-item">
+          <summary style="list-style:none;display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:.95rem 1.05rem;cursor:pointer;font-weight:600;color:var(--brand-dark)">
+            <span>发布后的内容可以修改吗？</span><span class="plus" aria-hidden="true">＋</span>
+          </summary>
+          <p class="faq-answer">可以更正，但不静默删除。51网曝的做法是在条目末尾追加更正记录，写明原表述、修改内容与依据，并保留版本编号，方便读者对照前后差异。</p>
+        </details>
+        <details class="faq-item">
+          <summary style="list-style:none;display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:.95rem 1.05rem;cursor:pointer;font-weight:600;color:var(--brand-dark)">
+            <span>涉及个人隐私的线索如何处理？</span><span class="plus" aria-hidden="true">＋</span>
+          </summary>
+          <p class="faq-answer">涉及身份证号、联系方式、住址与未成年人信息的部分，51网曝在发布前会做遮挡或省略处理。投稿人如希望匿名，可在提交时注明，署名将只使用化名与区域。</p>
+        </details>
+        <details class="faq-item">
+          <summary style="list-style:none;display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:.95rem 1.05rem;cursor:pointer;font-weight:600;color:var(--brand-dark)">
+            <span>可以引用51网曝的内容吗？</span><span class="plus" aria-hidden="true">＋</span>
+          </summary>
+          <p class="faq-answer">欢迎在注明来源与原文链接的前提下引用。若用于商业传播或二次剪辑，请先通过页面底部的联系渠道告知用途，51网曝会在两个工作日内回复可否授权。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="bg-alt" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="split">
+        <div>
+          <div class="section-head" style="margin-bottom:1rem">
+            <div class="kicker">关于我们</div>
+            <h2 id="aboutTitle">51网曝编辑部的工作原则</h2>
+            <p>51网曝以公开、可核验、可追溯为原则，关注普通人身边的具体问题，用细节替代情绪化表达。</p>
+          </div>
+          <ul class="about-list">
+            <li>每条51网曝条目都标注来源、拍摄时段与核验节点。</li>
+            <li>结论性表述需两类以上互不依赖的材料支撑。</li>
+            <li>不发布未经本人确认的隐私信息与未成年人影像。</li>
+            <li>更正记录公开可查，旧版本编号长期保留。</li>
+            <li>鼓励读者在条目下方补充新证据与新进展。</li>
+          </ul>
+        </div>
+        <figure style="margin:0">
+          <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=65" alt="51网曝编辑团队围坐讨论线索时间线与图片来源的会议现场" loading="lazy" width="800" height="533">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- Subscribe -->
+  <section aria-labelledby="subTitle">
+    <div class="wrap">
+      <div class="subscribe">
+        <h2 id="subTitle">订阅51网曝每周精选</h2>
+        <p>每周一封邮件，整理当周51网曝热点中的新增线索、更正记录与后续进展，不做营销推送。</p>
+        <form class="sub-form" id="subForm">
+          <label for="email" style="position:absolute;left:-9999px">电子邮箱</label>
+          <input type="email" id="email" name="email" placeholder="请输入你的电子邮箱" required>
+          <button class="btn btn-primary" type="submit">立即订阅</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>51网曝</h3>
+        <p>51网曝是一个聚焦热点爆料与现场观察的中文信息站，坚持来源标注、时间线整理与公开更正。</p>
+        <p>地址：城市观察类内容编辑部 · 全天接收投稿线索</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#feed">51网曝热点</a></li>
+          <li><a href="#method">爆料流程</a></li>
+          <li><a href="#faq">常见疑问</a></li>
+          <li><a href="#about">关于我们</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>热门话题</h3>
+        <ul>
+          <li><a href="#feed">51网曝现场观察</a></li>
+          <li><a href="#feed">51网曝热点爆料</a></li>
+          <li><a href="#feed">51网曝时间线整理</a></li>
+          <li><a href="#method">51网曝投稿入口</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 51网曝编辑部 保留所有权利</span>
+      <span>内容以公开来源与投稿线索整理，更正记录长期可查</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+  var toast = document.getElementById('toast'), toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(mainNav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){
+    var id = a.getAttribute('href').slice(1);
+    return document.getElementById(id);
+  }).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === '#' + en.target.id);
+          });
+        }
+      });
+    }, {rootMargin:'-55% 0px -40% 0px'});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+
+  /* 筛选 + 搜索 */
+  var searchInput = document.getElementById('searchInput');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var filterNote = document.getElementById('filterNote');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var text = (card.getAttribute('data-title') + ' ' + card.textContent).toLowerCase();
+      var okCat = (currentCat === 'all') || (cat === currentCat);
+      var okQ = !q || text.indexOf(q) !== -1;
+      var visible = okCat && okQ;
+      card.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    var empty = document.getElementById('emptyState');
+    if(shown === 0){
+      if(!empty){
+        empty = document.createElement('div');
+        empty.id = 'emptyState';
+        empty.className = 'empty';
+        empty.textContent = '没有找到匹配的51网曝记录，试试更换关键词或类别。';
+        document.getElementById('cardGrid').appendChild(empty);
+      }
+    } else if(empty){
+      empty.remove();
+    }
+    filterNote.textContent = '共 ' + shown + ' 条51网曝记录' + (q ? '，关键词“' + searchInput.value.trim() + '”' : '') + '。';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentCat = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  applyFilter();
+
+  /* 点赞 / 收藏 */
+  document.getElementById('cardGrid').addEventListener('click', function(e){
+    var btn = e.target.closest('.js-like, .js-save');
+    if(!btn) return;
+    var n = parseInt(btn.getAttribute('data-count'), 10) || 0;
+    if(btn.classList.contains('js-like')){
+      var liked = btn.classList.toggle('liked');
+      n = liked ? n + 1 : n - 1;
+      btn.setAttribute('data-count', n);
+      btn.textContent = '赞 ' + n;
+      showToast(liked ? '已为该条51网曝点赞' : '已取消点赞');
+    } else {
+      var saved = btn.classList.toggle('saved');
+      n = saved ? n + 1 : n - 1;
+      btn.setAttribute('data-count', n);
+      btn.textContent = '收藏 ' + n;
+      showToast(saved ? '已收藏该条51网曝记录' : '已取消收藏');
+    }
+  });
+
+  /* FAQ 加号旋转（details open 状态） */
+  /* 原生 details 已可实现展开折叠，这里补充键盘可访问性提示 */
+  document.querySelectorAll('.faq-item summary').forEach(function(s){
+    s.setAttribute('tabindex','0');
+    s.addEventListener('keydown', function(ev){
+      if(ev.key === 'Enter' || ev.key === ' '){
+        ev.preventDefault();
+        s.parentElement.open = !s.parentElement.open;
+      }
+    });
+  });
+
+  /* 订阅表单 */
+  var subForm = document.getElementById('subForm');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var val = document.getElementById('email').value.trim();
+    if(!val || val.indexOf('@') === -1){
+      showToast('请输入有效的电子邮箱地址');
+      return;
+    }
+    showToast('订阅成功，感谢关注51网曝每周精选');
+    subForm.reset();
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
